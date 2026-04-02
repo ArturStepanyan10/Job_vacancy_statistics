@@ -49,3 +49,7 @@ python script_for_solvit.py
 - `ConnectionError` - нет соединения с сервером;
 - `HTTPError` - ошибка HTTP;
 - `RequestException` - прочие ошибки запроса.
+
+### АДРЕС ПРОЕКТА
+
+solvit.space/projects/vacancies_statistics
